@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Balaji Jewellers | Hosapete</title>
+<style>
+:root{--g:#b88a32;--gl:#e5c77e;--ink:#211a12;--mut:#756d61;--line:#e9dfce;--cream:#fffaf1;--green:#0b6843}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:Arial,sans-serif;background:#fff}a{text-decoration:none;color:inherit}.c{width:min(1180px,92%);margin:auto}
+.top{height:36px;border-bottom:1px solid var(--line);font-size:11px;color:#766b5b;display:flex;align-items:center}.top .c{display:flex;justify-content:space-between}
+header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line)}.head{min-height:78px;display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center}
+.logo{display:flex;gap:10px;align-items:center}.mark{width:44px;height:44px;border:1px solid var(--g);border-radius:50%;display:grid;place-items:center;color:var(--g);font-size:21px}.logo b{font:22px Georgia,serif;display:block}.logo small{font-size:8px;letter-spacing:2px;color:#94723b}
+.search{height:40px;border:1px solid var(--line);display:flex}.search input{border:0;outline:0;flex:1;padding:0 12px}.search button{border:0;background:white;padding:0 14px;color:#756b5e}.actions{display:flex;gap:8px}.btn{border:1px solid var(--g);background:white;color:#795a25;padding:10px 15px;border-radius:3px;font-size:11px;font-weight:bold;cursor:pointer}.wa{background:var(--green);color:white;border-color:var(--green)}
+.menu{border-top:1px solid #f4eee5;border-bottom:1px solid var(--line)}.menu .c{display:flex;gap:25px;overflow:auto;min-height:44px;align-items:center}.menu a{font-size:11px;white-space:nowrap}.menu a:hover{color:var(--g)}
+.hero{background:linear-gradient(110deg,#f7eddb,#fffdf8 60%,#f0e2c6);min-height:430px}.hero .c{display:grid;grid-template-columns:1fr 1fr;align-items:center;min-height:430px}.copy{padding:45px 0}.tag{display:inline-block;padding:7px 12px;border:1px solid #dbc28d;color:#8e6828;border-radius:20px;font-size:9px;letter-spacing:1.5px;text-transform:uppercase}.hero h1{font:500 clamp(44px,6vw,70px)/1.02 Georgia,serif;margin:18px 0}.hero h1 span{color:#a87925}.hero p{max-width:530px;color:var(--mut);font-size:14px;line-height:1.8}.buttons{display:flex;gap:9px;flex-wrap:wrap;margin-top:22px}.primary{background:var(--g);color:#fff}.art{display:grid;place-items:center}.circle{width:300px;height:300px;border:1px solid #d7bd89;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,#fff,#f5ead3);box-shadow:0 20px 55px #8d6b3320;position:relative}.circle:before,.circle:after{content:"";position:absolute;border:1px solid #e4d2aa;border-radius:50%}.circle:before{inset:28px}.circle:after{inset:60px}.j{font-size:85px;color:#b98b32}.circle span{position:absolute;bottom:45px;font-size:9px;letter-spacing:3px;color:#8a6936}
+.rates{margin-top:-28px;position:relative}.rategrid{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);box-shadow:0 10px 30px #39260d12;background:#fff}.rate{padding:22px 26px;border-right:1px solid var(--line)}.rate:last-child{border:0}.label{font-size:9px;letter-spacing:2px;color:#98743a;text-transform:uppercase}.rate h2{font:23px Georgia,serif;margin:6px 0}.price{font-size:28px;font-weight:bold}.note,.updated{font-size:10px;color:#8b8173;margin-top:5px}
+section{padding:70px 0}.alt{background:var(--cream)}.title{text-align:center;margin-bottom:32px}.title small{font-size:9px;letter-spacing:2px;color:#9b742d;text-transform:uppercase}.title h2{font:36px Georgia,serif;margin:7px 0}.title p{font-size:12px;color:var(--mut)}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.card{border:1px solid var(--line);background:#fff;padding:22px;min-height:175px;transition:.2s}.card:hover{transform:translateY(-3px);box-shadow:0 12px 30px #39260d12;border-color:#d6b66d}.icon{font-size:38px;color:var(--g)}.card h3{font:21px Georgia,serif;margin:12px 0 5px}.card p{font-size:11px;color:var(--mut);line-height:1.6}.products .card{padding:0;overflow:hidden}.pic{height:185px;display:grid;place-items:center;background:linear-gradient(145deg,#fbf5e9,#eee0c5);font-size:65px;color:#b98b32}.body{padding:15px}.body small{font-size:9px;color:#98743a;letter-spacing:1px}.body h3{margin:4px 0;font-size:17px}.body span{font-size:10px;color:var(--mut)}.body button{width:100%;margin-top:11px;padding:9px;border:1px solid #c9a45d;background:#fffaf0;color:#805e27;font-size:10px;font-weight:bold}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line)}.trust>div{padding:22px;text-align:center;border-right:1px solid var(--line)}.trust>div:last-child{border:0}.trust b{display:block;font:18px Georgia,serif;margin:7px}.trust span{font-size:10px;color:var(--mut)}
+.contact{background:#2a2116;color:#fff}.contact .title h2{color:#efd9a2}.contact .title p{color:#c5b8a4}.contactgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:15px}.contactcard{border:1px solid #5a4727;background:#34291a;padding:28px}.contactcard h3{font:24px Georgia,serif;color:#efd59b}.contactcard p{font-size:12px;color:#d5c8b4;line-height:1.8}
+footer{background:#17110b;color:#a89b87;padding:30px 0;font-size:10px}.foot{display:flex;justify-content:space-between}
+.share{position:fixed;right:18px;bottom:18px;width:50px;height:50px;border:0;border-radius:50%;background:var(--g);color:#fff;font-size:19px;box-shadow:0 8px 25px #0003;cursor:pointer}
+@media(max-width:850px){.head{grid-template-columns:1fr auto}.search{grid-column:1/-1}.hero .c{grid-template-columns:1fr;text-align:center}.hero p{margin:auto}.buttons{justify-content:center}.art{padding:20px}.grid4{grid-template-columns:1fr 1fr}.products .card{min-height:0}.trust{grid-template-columns:1fr 1fr}.trust>div:nth-child(2){border-right:0}.trust>div:nth-child(-n+2){border-bottom:1px solid var(--line)}.contactgrid{grid-template-columns:1fr}}
+@media(max-width:550px){.top{display:none}.actions .btn:first-child{display:none}.logo b{font-size:18px}.circle{width:250px;height:250px}.rategrid{grid-template-columns:1fr}.rate{border-right:0;border-bottom:1px solid var(--line)}.rate:last-child{border-bottom:0}.grid4{grid-template-columns:1fr 1fr}.products .pic{height:150px}.foot{display:block;text-align:center}.foot div+div{margin-top:10px}}
+</style>
+</head>
+<body>
+<div class="top"><div class="c"><span>SINCE 1995 • TRUSTED JEWELLERY • HOSAPETE</span><span>10:30 AM – 8:30 PM • THURSDAY HOLIDAY</span></div></div>
+<header><div class="c head">
+<a class="logo" href="#home"><div class="mark">✦</div><div><b>Balaji Jewellers</b><small>Premium Gold Jewellery</small></div></a>
+<div class="search"><input id="q" placeholder="Search jewellery, collections..."><button onclick="search()">⌕ Search</button></div>
+<div class="actions"><button class="btn" onclick="share()">↗ Share</button><a class="btn wa" href="https://wa.me/919538448721?text=Hello%20Balaji%20Jewellers" target="_blank">WhatsApp</a></div>
+</div><nav class="menu"><div class="c"><a href="#home">Home</a><a href="#categories">Categories</a><a href="#gold">Gold Jewellery</a><a href="#diamond">Diamond Jewellery</a><a href="#wedding">Wedding</a><a href="#products">New Arrivals</a><a href="#contact">Contact Us</a></div></nav></header>
+<main id="home">
+<section class="hero"><div class="c"><div class="copy"><div class="tag">Balaji Jewellers • Hosapete</div><h1>Jewellery made for <span>your moments.</span></h1><p>Discover elegant gold, diamond and wedding jewellery from a trusted showroom in Hosapete. Check today's gold rate and contact us directly for designs and availability.</p><div class="buttons"><a class="btn primary" href="#products">Explore Jewellery</a><a class="btn" href="https://wa.me/919538448721?text=Hello%20Balaji%20Jewellers" target="_blank">Enquire on WhatsApp</a></div></div><div class="art"><div class="circle"><div class="j">♢</div><span>BALAJI JEWELLERS</span></div></div></div></section>
+<div class="rates"><div class="c rategrid"><div class="rate"><div class="label">Retail Metal Rate</div><h2>Gold — 24K (999)</h2><div class="price" data-rate="24k">₹16,750 / gram</div><div class="note">Making charges + GST applicable</div><div class="updated">Please confirm the latest showroom rate before purchase.</div></div><div class="rate"><div class="label">22K Jewellery Rate</div><h2>Gold — 22K</h2><div class="price" data-rate="22k">₹15,750 / gram</div><div class="note">Making charges + GST applicable</div><div class="updated">Please confirm the latest showroom rate before purchase.</div></div></div></div>
+<div class="c" style="text-align:center;padding:10px 0 0;color:#8b8173;font-size:10px">
+  Store: Main Bazaar, Beside Lakshmi Medical, Hosapete • 10:30 AM – 8:30 PM • Thursday Holiday
+</div>
+</div>
+<section id="categories"><div class="c"><div class="title"><small>Shop by category</small><h2>Find Your Jewellery</h2><p>Choose a collection and explore the designs available at Balaji Jewellers.</p></div><div class="grid4">
+<a class="card" id="gold" href="#products"><div class="icon">♢</div><h3>Gold Jewellery</h3><p>Elegant gold designs for everyday wear and special occasions.</p></a>
+<a class="card" id="diamond" href="#products"><div class="icon">◇</div><h3>Diamond Jewellery</h3><p>Refined styles for celebrations, gifting and unforgettable moments.</p></a>
+<a class="card" id="wedding" href="#products"><div class="icon">✦</div><h3>Wedding Jewellery</h3><p>Bridal and family jewellery for your most important occasions.</p></a>
+<a class="card" href="#products"><div class="icon">♡</div><h3>Daily Wear</h3><p>Simple, elegant pieces designed for everyday style.</p></a>
+</div></div></section>
+<section class="alt" id="products"><div class="c"><div class="title"><small>Featured</small><h2>Trending Jewellery</h2><p>These are ready-made placeholders; your real jewellery photos can be added next.</p></div><div class="grid4 products">
+<div class="card product" data-s="gold necklace chain"><div class="pic">♢</div><div class="body"><small>GOLD • 01</small><h3>Gold Necklace</h3><span>Weight & price on enquiry</span><button onclick="enquire('Gold Necklace')">CONTACT US</button></div></div>
+<div class="card product" data-s="gold earrings jhumka"><div class="pic">◇</div><div class="body"><small>GOLD • 02</small><h3>Gold Earrings</h3><span>Weight & price on enquiry</span><button onclick="enquire('Gold Earrings')">CONTACT US</button></div></div>
+<div class="card product" data-s="gold bracelet kada"><div class="pic">◯</div><div class="body"><small>GOLD • 03</small><h3>Bracelet / Kada</h3><span>Weight & price on enquiry</span><button onclick="enquire('Bracelet / Kada')">CONTACT US</button></div></div>
+<div class="card product" data-s="wedding bridal set"><div class="pic">✦</div><div class="body"><small>WEDDING • 04</small><h3>Wedding Set</h3><span>Weight & price on enquiry</span><button onclick="enquire('Wedding Set')">CONTACT US</button></div></div>
+<div class="card product" data-s="gold ring anguthi"><div class="pic">◌</div><div class="body"><small>GOLD • 05</small><h3>Gold Ring</h3><span>Weight & price on enquiry</span><button onclick="enquire('Gold Ring')">CONTACT US</button></div></div>
+<div class="card product" data-s="mangalsutra wedding"><div class="pic">♧</div><div class="body"><small>WEDDING • 06</small><h3>Mangalsutra</h3><span>Weight & price on enquiry</span><button onclick="enquire('Mangalsutra')">CONTACT US</button></div></div>
+<div class="card product" data-s="diamond ring"><div class="pic">◇</div><div class="body"><small>DIAMOND • 07</small><h3>Diamond Ring</h3><span>Weight & price on enquiry</span><button onclick="enquire('Diamond Ring')">CONTACT US</button></div></div>
+<div class="card product" data-s="gold chain"><div class="pic">〰</div><div class="body"><small>GOLD • 08</small><h3>Gold Chain</h3><span>Weight & price on enquiry</span><button onclick="enquire('Gold Chain')">CONTACT US</button></div></div>
+</div></div></section>
+<section><div class="c"><div class="title"><small>Why choose us</small><h2>Trusted Jewellery. Personal Service.</h2><p>Everything you need to make your showroom visit simple.</p></div><div class="trust"><div>✦<b>Since 1995</b><span>Trusted jewellery presence</span></div><div>✓<b>Clear Information</b><span>Gold rate and store details</span></div><div>◇<b>Curated Designs</b><span>Gold, diamond & wedding styles</span></div><div>♡<b>Direct Assistance</b><span>Easy WhatsApp enquiry</span></div></div></div></section>
+<section class="contact" id="contact"><div class="c"><div class="title"><small style="color:#d9b86a">Visit our showroom</small><h2>Balaji Jewellers, Hosapete</h2><p>Visit us for designs, rates and availability.</p></div><div class="contactgrid"><div class="contactcard"><h3>Store Address</h3><p>📍 Main Bazaar, Beside Lakshmi Medical, Hosapete</p><div class="buttons"><a class="btn primary" href="https://maps.app.goo.gl/ToSRUWJUZFqcz91h6?g_st=ic" target="_blank">📍 Get Directions</a></div></div><div class="contactcard"><h3>Contact & Timings</h3><p>🕥 Open: 10:30 AM – 8:30 PM<br>🚫 Thursday: Holiday</p><p>💬 WhatsApp us for latest designs, rates and availability.</p><div class="buttons"><a class="btn primary" href="https://wa.me/919538448721?text=Hello%20Balaji%20Jewellers" target="_blank">💬 WhatsApp Us</a><button class="btn" onclick="share()">↗ Share Website</button></div></div></div></div></section>
+</main>
+<footer><div class="c foot"><div><b>Balaji Jewellers</b><br>Main Bazaar, Beside Lakshmi Medical, Hosapete</div><div>Since 1995 • Trusted Jewellery<br>© 2026 Balaji Jewellers</div></div></footer>
+<button class="share" onclick="share()" title="Share Website">↗</button>
+<script>
+/* ================================
+   DAILY GOLD RATE - CHANGE ONLY HERE
+   ================================ */
+const GOLD_RATE_24K = 16750;
+const GOLD_RATE_22K = 15750;
+
+/* Do not edit below this line. */
+
+function updateGoldRates(){
+  document.querySelectorAll('[data-rate="24k"]').forEach(el=>{
+    el.textContent = "₹" + GOLD_RATE_24K.toLocaleString("en-IN") + " / gram";
+  });
+
+  document.querySelectorAll('[data-rate="22k"]').forEach(el=>{
+    el.textContent = "₹" + GOLD_RATE_22K.toLocaleString("en-IN") + " / gram";
+  });
+}
+
+function share(){const d={title:"Balaji Jewellers",text:"Visit Balaji Jewellers - Premium Gold Jewellery in Hosapete.",url:location.href};if(navigator.share)navigator.share(d).catch(()=>{});else navigator.clipboard?.writeText(location.href).then(()=>alert("Website link copied!"))}
+function enquire(p){location.href="https://wa.me/919538448721?text="+encodeURIComponent("Hello Balaji Jewellers, I am interested in "+p+". Please share details, price and availability.")}
+function search(){let q=document.getElementById("q").value.toLowerCase(),ps=document.querySelectorAll(".product");ps.forEach(p=>p.style.display=(!q||(p.innerText+" "+p.dataset.s).toLowerCase().includes(q))?"block":"none");document.getElementById("products").scrollIntoView({behavior:"smooth"})}
+document.getElementById("q").addEventListener("keydown",e=>{if(e.key==="Enter")search()});
+updateGoldRates();
+</script>
+</body>
+</html>
